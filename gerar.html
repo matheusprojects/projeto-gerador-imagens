@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.2">
+    <title>Gerar imagens</title>
+    
+    <link rel="stylesheet" href="estilos/estilo.css">
+    
+    <link rel="stylesheet" href="estilos/responsivo.css">
+</head>
+<body>
+    <header>
+        <h2>Onde a Mágica Acontece</h2>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="galeria.html">Galeria</a></li>
+                <li><a href="gerar.html">Gerar Imagem</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <form action="#">
+            <h2>O Que Vamos Criar Hoje?</h2>
+            
+            <label for="descricao">Descrição</label>
+            <input type="text" id="descricao" name="descricao" required placeholder="Ex: Bananinha"> <!-- Menção honrosa a Garrido -->
+            
+            <label for="estilo">Estilo da Imagem:</label>
+            <select id="estilo" name="estilo">
+                <option value="fotorealista">Fotorealista</option>
+                <option value="arte-digital" selected>Arte Digital</option>
+                <option value="anime">Anime</option>
+                <option value="fantasia">Fantasia</option>
+                <option value="cyberpunk">Cyberpunk</option>
+            </select>
+            <button type="submit">Gerar</button>
+        </form>
+
+        <h3>Seu Resultado:</h3>
+        <img src="https://picsum.photos/400/200" alt="Imagem gerada" id="imagem-gerada">
+        <p>Gostou? Gere outra imagem ou explore a galeria para mais inspiração.</p>
+        
+    </main>
+    <footer>
+    <footer>
+    <p>Acompanhe nosso desenvolvimento no GitHub!</p>
+    <p>
+        <a href="https://github.com/matheusprojects/projeto-gerador-imagens" target="_blank">GitHub</a>
+    </p>
+</footer>
+</footer>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.2">
+    <title>Contato</title>
+    
+    <link rel="stylesheet" href="estilos/estilo.css">
+    <link rel="stylesheet" href="estilos/responsivo.css">
+</head>
+<body>
+    <header>
+        <h2>Contato</h2>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="galeria.html">Galeria</a></li>
+                <li><a href="gerar.html">Gerar Imagem</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="form-container">
+            <div class="contact-info">
+                <h2>Adoraríamos Ouvir de Você</h2>
+                <p>Sua opinião, sugestões e perguntas são essenciais para o crescimento deste site. Use o formulário ao lado para nos enviar uma mensagem.</p>
+                <div class="alternative-contact">
+                    <h4>Outras formas de contato:</h4>
+                    <p><strong>E-mail:</strong> <a href="mailto:mfo@cesar.school">mfo@cesar.school</a></p>
+                    <p><strong>GitHub:</strong> <a href="https://github.com/matheusprojects/projeto-gerador-imagens" target="_blank">Nosso Projeto</a></p>
+                </div>
+            </div>
+
+            <form action="#" class="contact-form">
+                <fieldset>
+                    <legend>Envie sua Mensagem</legend>
+                    
+                    <label for="assunto">Assunto:</label>
+                    <select id="assunto" name="assunto" required>
+                        <option value="" disabled selected>Selecione um motivo...</option>
+                        <option value="sugestao">Feedback ou Sugestão</option>
+                        <option value="problema">Relatar um Problema Técnico</option>
+                        <option value="duvida">Dúvidas Gerais</option>
+                        <option value="parceria">Parcerias ou Negócios</option>
+                    </select>
+
+                    <label for="nome">Seu Nome:</label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required>
+                    
+                    <label for="email">Seu E-mail:</label>
+                    <input type="email" id="email" name="email" placeholder="exemplo@email.com" required>
+                    
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea id="mensagem" name="mensagem" required rows="5" placeholder="Escreva sua mensagem aqui..."></textarea>
+                    
+                    <button type="submit">Enviar Mensagem</button>
+                </fieldset>
+            </form>
+        </div>
+    </main>
+    
+    <footer>
+    <p>Acompanhe nosso desenvolvimento no GitHub!</p>
+    <p>
+        <a href="https://github.com/matheusprojects/projeto-gerador-imagens" target="_blank">GitHub</a>
+    </p>
+</footer>
+</body>
+</html>
