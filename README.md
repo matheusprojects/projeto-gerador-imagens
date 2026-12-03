@@ -2,6 +2,8 @@
 
 Site estático multipágina com a interface de um gerador de imagens por IA: o usuário descreve uma cena, escolhe um estilo e vê o resultado. Projeto de estudo de **HTML e CSS**, com layout responsivo.
 
+🔗 **Acesse:** https://matheusprojects.github.io/projeto-gerador-imagens/
+
 > A geração de imagens ainda não está ligada a um modelo de IA: a página "Gerar Imagem" mostra uma imagem de exemplo (Lorem Picsum).
 
 ## 📄 Páginas
