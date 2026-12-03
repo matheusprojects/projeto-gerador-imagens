@@ -2,62 +2,80 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.2">
-    <title>Galeria</title>
-    
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Galeria de imagens geradas.">
+    <title>Galeria | Gerador de Imagens com IA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&family=Inter:wght@400;700&display=swap">
     <link rel="stylesheet" href="estilos/estilo.css">
-    
-    <link rel="stylesheet" href="estilos/responsivo.css">
+    <script src="js/app.js" defer></script>
 </head>
 <body>
-    <header>
-        <h2>Galeria</h2>
-        <nav>
-            <ul>
+    <a class="link-pular" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="cabecalho">
+        <a class="marca" href="index.html">Gerador de Imagens com IA</a>
+        <nav aria-label="Principal">
+            <ul class="menu">
                 <li><a href="index.html">Início</a></li>
                 <li><a href="sobre.html">Sobre</a></li>
-                <li><a href="galeria.html">Galeria</a></li>
+                <li><a href="galeria.html" aria-current="page">Galeria</a></li>
                 <li><a href="gerar.html">Gerar Imagem</a></li>
                 <li><a href="contato.html">Contato</a></li>
             </ul>
         </nav>
     </header>
 
-    <main>
-        <h2>Navegue por Nossas Criações</h2>
-        <div class="gallery">
-            <div class="card">
-                <img src="https://picsum.photos/300/200?random=1" alt="Imagem gerada 1">
-            </div>
-            <div class="card">
-                <img src="https://picsum.photos/300/200?random=2" alt="Imagem gerada 2">
-            </div>
-            <div class="card">
-                <img src="https://picsum.photos/300/200?random=3" alt="Imagem gerada 3">
-            </div>
-            <div class="card">
-                <img src="https://picsum.photos/300/200?random=4" alt="Imagem gerada 4">
-            </div>
-            <div class="card">
-                <img src="https://picsum.photos/300/200?random=5" alt="Imagem gerada 5">
-            </div>
-            <div class="card">
-                <img src="https://picsum.photos/300/200?random=6" alt="Imagem gerada 6">
-            </div>
-            <div class="card">
-                <img src="https://picsum.photos/300/200?random=7" alt="Imagem gerada 7">
-            </div><div class="card">
-                <img src="https://picsum.photos/300/200?random=8" alt="Imagem gerada 8">
-            </div><div class="card">
-                <img src="https://picsum.photos/300/200?random=9" alt="Imagem gerada 9">
-            </div>
-        </div>
+    <main id="conteudo">
+        <h1>Galeria</h1>
+
+        <section aria-labelledby="titulo-suas">
+            <h2 id="titulo-suas">Suas criações</h2>
+            <ul class="galeria" id="galeria-salvas"></ul>
+            <p class="aviso-vazio" id="aviso-vazio">Você ainda não salvou nenhuma imagem. <a href="gerar.html">Gere a primeira</a>.</p>
+        </section>
+
+        <section aria-labelledby="titulo-exemplos">
+            <h2 id="titulo-exemplos">Exemplos</h2>
+            <ul class="galeria">
+                <li>
+                    <figure class="card">
+                        <img src="https://picsum.photos/seed/aurora-montanha/600/400" width="600" height="400" loading="lazy" alt="Imagem de exemplo">
+                    </figure>
+                </li>
+                <li>
+                    <figure class="card">
+                        <img src="https://picsum.photos/seed/cidade-neon/600/400" width="600" height="400" loading="lazy" alt="Imagem de exemplo">
+                    </figure>
+                </li>
+                <li>
+                    <figure class="card">
+                        <img src="https://picsum.photos/seed/floresta-nevoa/600/400" width="600" height="400" loading="lazy" alt="Imagem de exemplo">
+                    </figure>
+                </li>
+                <li>
+                    <figure class="card">
+                        <img src="https://picsum.photos/seed/praia-recife/600/400" width="600" height="400" loading="lazy" alt="Imagem de exemplo">
+                    </figure>
+                </li>
+                <li>
+                    <figure class="card">
+                        <img src="https://picsum.photos/seed/castelo-nuvens/600/400" width="600" height="400" loading="lazy" alt="Imagem de exemplo">
+                    </figure>
+                </li>
+                <li>
+                    <figure class="card">
+                        <img src="https://picsum.photos/seed/robo-jardim/600/400" width="600" height="400" loading="lazy" alt="Imagem de exemplo">
+                    </figure>
+                </li>
+            </ul>
+        </section>
     </main>
-    <footer>
-    <p>Acompanhe nosso desenvolvimento no GitHub!</p>
-    <p>
-        <a href="https://github.com/matheusprojects/projeto-gerador-imagens" target="_blank">GitHub</a>
-    </p>
-</footer>
+
+    <footer class="rodape">
+        <p>Projeto acadêmico da CESAR School.</p>
+        <p><a href="https://github.com/matheusprojects/projeto-gerador-imagens" target="_blank" rel="noopener">Código no GitHub</a></p>
+    </footer>
 </body>
 </html>
